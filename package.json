@@ -29,7 +29,7 @@
     "dependencies": {
         "@navikt/familie-logging": "7.0.11",
         "@portabletext/react": "8.0.1",
-        "@sanity/client": "8.16.0",
+        "@sanity/client": "8.17.0",
         "axios": "1.21.1",
         "date-fns": "4.4.0",
         "dotenv": "18.0.10",
@@ -37,7 +37,7 @@
         "express-session": "1.19.0",
         "react": "19.3.1",
         "react-dom": "19.3.1",
-        "styled-components": "6.6.0",
+        "styled-components": "6.7.0",
         "tslib": "2.9.1",
         "typescript": "7.0.2"
     },
@@ -45,8 +45,8 @@
         "@biomejs/biome": "2.6.9",
         "@types/express": "5.0.6",
         "@types/express-session": "1.19.0",
-        "@types/node": "26.6.6",
-        "@types/react": "19.3.0",
+        "@types/node": "26.6.11",
+        "@types/react": "19.3.3",
         "@types/react-dom": "19.3.0",
         "@types/styled-components": "5.1.36",
         "husky": "9.1.7",
