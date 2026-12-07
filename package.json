@@ -28,7 +28,7 @@
     },
     "dependencies": {
         "@navikt/familie-logging": "7.0.11",
-        "@portabletext/react": "8.0.1",
+        "@portabletext/react": "8.0.2",
         "@sanity/client": "8.17.0",
         "axios": "1.21.1",
         "date-fns": "4.4.0",
