@@ -379,7 +379,7 @@
                     "søknadsgrunnlag": {
                         "id": "f00393fc-5e8b-48c1-9a6c-df84cdc9f322",
                         "navn": "FORFJAMSET HATT",
-                        "fødselsnummer": "03101868485",
+                        "fødselsnummer": "03501859612",
                         "fødselTermindato": "2018-10-03",
                         "erBarnetFødt": true,
                         "harSammeAdresse": true,
@@ -406,11 +406,11 @@
                     "registergrunnlag": {
                         "id": "f00393fc-5e8b-48c1-9a6c-df84cdc9f322",
                         "navn": "FORFJAMSET HATT",
-                        "fødselsnummer": "03101868485",
+                        "fødselsnummer": "03501859612",
                         "harSammeAdresse": true,
                         "forelder": {
                             "navn": "SNILL KAMELEON",
-                            "fødselsnummer": "17128221697",
+                            "fødselsnummer": "17528216684",
                             "fødselsdato": "1982-12-17",
                             "bosattINorge": true,
                             "land": null,
@@ -423,7 +423,7 @@
                     "søknadsgrunnlag": {
                         "id": "6acb3212-5ca1-49b3-b40b-116afd8cbf97",
                         "navn": "RASK HØYSTAKK",
-                        "fødselsnummer": "22091479161",
+                        "fødselsnummer": "22491481173",
                         "fødselTermindato": "2014-09-22",
                         "erBarnetFødt": true,
                         "harSammeAdresse": true,
@@ -450,11 +450,11 @@
                     "registergrunnlag": {
                         "id": "6acb3212-5ca1-49b3-b40b-116afd8cbf97",
                         "navn": "RASK HØYSTAKK",
-                        "fødselsnummer": "22091479161",
+                        "fødselsnummer": "22491481173",
                         "harSammeAdresse": true,
                         "forelder": {
                             "navn": "SNILL KAMELEON",
-                            "fødselsnummer": "17128221697",
+                            "fødselsnummer": "17528216684",
                             "fødselsdato": "1982-12-17",
                             "bosattINorge": true,
                             "land": null
